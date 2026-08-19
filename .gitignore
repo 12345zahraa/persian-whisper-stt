@@ -1,0 +1,8 @@
+whisper_env/
+__pycache__/
+*.dll
+*.exe
+*.m4a
+result.txt
+temp_clean_audio.wav
+live_recorded_voice.wav
